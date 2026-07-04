@@ -1,0 +1,15 @@
+.btn-primary{
+
+    background:var(--primary);
+
+    border:none;
+
+    border-radius:12px;
+
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-hover);
+
+}

@@ -1,0 +1,39 @@
+:root{
+
+    /* BRAND */
+
+    --primary:#31B2BF;
+
+    --primary-hover:#279CA8;
+
+    /* UI */
+
+    --background:#F6F8FB;
+
+    --card:#FFFFFF;
+
+    --border:#E5E7EB;
+
+    --text:#1F2937;
+
+    --muted:#6B7280;
+
+    --success:#22C55E;
+
+    --warning:#F59E0B;
+
+    --danger:#EF4444;
+
+    --info:#3B82F6;
+
+    /* Radius */
+
+    --radius:16px;
+
+    /* Shadow */
+
+    --shadow:
+
+        0 6px 18px rgba(0,0,0,.05);
+
+}

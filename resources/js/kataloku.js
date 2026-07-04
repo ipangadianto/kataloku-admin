@@ -1,0 +1,1 @@
+console.log("Kataloku Admin Loaded");
